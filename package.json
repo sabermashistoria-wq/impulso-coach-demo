@@ -1,0 +1,12 @@
+{
+  "name": "impulso-coach-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo online de Impulso Coach para entrenadores personales",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
