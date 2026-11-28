@@ -1,0 +1,4 @@
+node_modules/
+auth-data.json
+students-data.json
+.env
